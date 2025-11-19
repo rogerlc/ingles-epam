@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Examen Inglés - Roger</title>
+
+<style>
+body { font-family: Arial, sans-serif; max-width:900px; margin:20px auto; padding:0 16px; }
+.question { border-bottom:1px solid #eee; padding:12px 0; }
+.q-title { font-weight:600; margin-bottom:8px; }
+.options { margin-left:0; padding-left:0; list-style:none; }
+.options li { margin:6px 0; }
+.explanation { margin-top:8px; display:none; background:#f9f9f9; padding:8px; border-radius:6px; }
+.result { margin-top:12px; font-weight:700; }
+.correct { color:green; }
+.incorrect { color:red; }
+.controls { margin:18px 0; }
+button { margin-right:8px; padding:8px 12px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
+</style>
+
+</head>
+<body>
+
+<h1>Examen Inglés - Bloque</h1>
+
+<div id="questions"></div>
+
+<div class="controls">
+  <button id="gradeBtn">Calificar</button>
+  <button id="explainBtn">Mostrar explicación</button>
+  <button id="resetBtn">Reiniciar</button>
+</div>
+
+<div id="score" class="result"></div>
+
+<script src="preguntas.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
